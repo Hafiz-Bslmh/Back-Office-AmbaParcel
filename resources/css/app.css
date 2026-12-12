@@ -12,3 +12,92 @@
     --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
         'Segoe UI Symbol', 'Noto Color Emoji';
 }
+
+        body {
+            font-family: Inter, sans-serif
+        }
+
+        .nav-active {
+            background: #dc2626;
+            color: white
+        }
+
+        .nav-link:hover {
+            background: #f1f5f9
+        }
+
+        .table-head {
+            background: #f8fafc;
+            color: #64748b;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: .06em
+        }
+
+        .field {
+            width: 100%;
+            border: 1px solid #e2e8f0;
+            border-radius: 10px;
+            padding: 9px 12px;
+            font-size: 13px;
+            background: white
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 9px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 600
+        }
+
+        .btn-red {
+            background: #dc2626;
+            color: white
+        }
+
+        .btn-red:hover {
+            background: #b91c1c
+        }
+
+        .btn-light {
+            border: 1px solid #e2e8f0;
+            background: white;
+            color: #334155
+        }
+
+        .card {
+            background: white;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px
+        }
+
+        .badge {
+            display: inline-block;
+            border-radius: 999px;
+            padding: 4px 9px;
+            font-size: 11px;
+            font-weight: 700
+        }
+
+        .badge-green {
+            background: #dcfce7;
+            color: #15803d
+        }
+
+        .badge-amber {
+            background: #fef3c7;
+            color: #b45309
+        }
+
+        .badge-red {
+            background: #fee2e2;
+            color: #b91c1c
+        }
+
+        .badge-blue {
+            background: #dbeafe;
+            color: #1d4ed8
+        }
