@@ -17,7 +17,7 @@
     <aside class="w-64 bg-white border-r border-slate-200 fixed top-16 bottom-0 left-0 z-30 hidden lg:flex flex-col">
         <div class="px-4 pt-6 text-[10px] font-bold uppercase tracking-widest text-slate-400">Navigasi Utama</div>
         <nav class="p-3 space-y-1 text-sm">
-            @php($menus = [['dashboard', 'Dashboard', 'layout-dashboard']])
+            @php($menus = [['dashboard', 'Dashboard', 'layout-dashboard'], ['layanan', 'Layanan', 'truck']])
             @foreach($menus as [$key, $label, $icon])
                 <a href="{{ route('admin.' . $key) }}"
                     class="nav-link flex items-center gap-3 px-3 py-3 rounded-xl font-semibold {{ request()->routeIs('admin.' . $key) ? 'nav-active' : 'text-slate-600' }}"><i
